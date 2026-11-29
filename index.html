@@ -1,34 +1,37 @@
+
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Full Stack Web Developer</title>
-    
-        <!-- Font Awesome Icons -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-        <!-- Google Fonts -->
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-        <!-- Custom CSS -->
-        <link rel="stylesheet" href="./css/style.css">
-        <link rel="stylesheet" href="./css/media.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
 
 </head>
 <body>
 
     <!-- Navbar -->
-    
+
     <nav id="main-nav" class="navbar">
         <div class="container nav-container">
             <a class="navbar-brand" href="#home">
                 <span class="text-primary">&lt;</span>RD Web<span class="text-primary">/&gt;</span>
             </a>
+
             <button class="navbar-toggler" id="nav-toggle" aria-label="Toggle navigation">
                 <i class="fas fa-bars"></i>
             </button>
+
             <div class="nav-menu" id="nav-menu">
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
@@ -37,6 +40,7 @@
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
+
                 <div class="nav-btn-container">
                     <a href="resume.pdf" download class="btn btn-primary btn-pill">
                         <i class="fas fa-file-arrow-down icon-mr"></i>Resume
@@ -47,55 +51,86 @@
     </nav>
 
     <!-- Hero Section -->
+
     <section id="home" class="hero-section">
         <div class="container py-5">
             <div class="hero-grid">
+
                 <div class="hero-content">
                     <span class="badge-primary">
-                        👋 स्वगातम है मेरे पोर्टफोलियो में
+                        👋 Welcome to My Portfolio
                     </span>
-                    <h1 class="hero-title">Hi, I'm a <span class="text-primary">Web Developer</span></h1>
+
+                    <h1 class="hero-title">
+                        Hi, I'm a <span class="text-primary">Web Developer</span>
+                    </h1>
+
                     <p class="hero-description">
-                        मैं आधुनिक, स्वच्छ और रेस्पॉन्सिव वेब एप्लीकेशन्स बनाता हूँ। Frontend डिज़ाइन से लेकर PHP और MySQL डेटाबेस आर्किटेक्चर में मेरी अच्छी पकड़ है।
+                        I build modern, clean, and responsive web applications. I have a good understanding of frontend design, PHP, and MySQL database architecture.
                     </p>
+
                     <div class="btn-group">
-                        <a href="#projects" class="btn btn-primary btn-lg btn-pill">प्रोजेक्ट्स देखें</a>
-                        <a href="#contact" class="btn btn-outline-light btn-lg btn-pill">संपर्क करें</a>
+                        <a href="#projects" class="btn btn-primary btn-lg btn-pill">View Projects</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg btn-pill">Contact Me</a>
                     </div>
                 </div>
+
                 <div class="hero-image-container">
                     <div class="profile-img-wrapper">
                         <img src="./Images/profilephoto.jpeg" alt="Profile" class="profile-img">
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
 
     <!-- About Section -->
+
     <section id="about" class="py-5">
         <div class="container py-4">
+
             <h2 class="section-title">About Me</h2>
+
             <div class="card-wrapper">
                 <div class="card p-5">
+
                     <div class="about-grid">
+
                         <div class="about-text">
-                            <h3 class="about-heading">पैशनेट फुल-स्टैक डेवलपर</h3>
+                            <h3 class="about-heading">Passionate Full Stack Developer</h3>
+
                             <p class="text-muted">
-                                मैं एक उत्साही वेब डेवलपर हूँ जो साफ (Clean) और मेंटेन करने योग्य कोड लिखने में विश्वास रखता हूँ। मुझे यूजर-फ्रेंडली इंटरफेस बनाने और PHP/MySQL के साथ बैकएंड लॉजिक हैंडल करने में महारत हासिल है।
+                                I am an enthusiastic web developer who believes in writing clean and maintainable code. I enjoy creating user-friendly interfaces and handling backend logic using PHP and MySQL.
                             </p>
+
                             <p class="text-muted mb-0">
-                                मैं लगातार अपनी स्किल्स को अपडेट करता रहता हूँ और नई तकनीकों को सीखकर उन्हें रियल-वर्ल्ड प्रोजेक्ट्स में लागू करने के लिए हमेशा उत्सुक रहता हूँ।
+                                I continuously improve my skills and always stay eager to learn new technologies and apply them to real-world projects.
                             </p>
                         </div>
+
                         <div class="about-info">
                             <div class="info-box">
-                                <div class="info-item"><strong>रोल:</strong> Web Developer</div>
-                                <div class="info-item"><strong>फोकस:</strong> Frontend & PHP Backend</div>
-                                <div class="info-item"><strong>डेटाबेस:</strong> MySQL</div>
-                                <div class="info-item mb-0"><strong>उपलब्धता:</strong> जॉब / फ्रीलांस के लिए उपलब्ध</div>
+
+                                <div class="info-item">
+                                    <strong>Role:</strong> Web Developer
+                                </div>
+
+                                <div class="info-item">
+                                    <strong>Focus:</strong> Frontend & PHP Backend
+                                </div>
+
+                                <div class="info-item">
+                                    <strong>Database:</strong> MySQL
+                                </div>
+
+                                <div class="info-item mb-0">
+                                    <strong>Availability:</strong> Available for Jobs / Freelancing
+                                </div>
+
                             </div>
                         </div>
+
                     </div>
                 </div>
             </div>
@@ -103,16 +138,19 @@
     </section>
 
     <!-- Skills Section -->
+
     <section id="skills" class="py-5 bg-light">
         <div class="container py-4">
+
             <h2 class="section-title">Technical Skills</h2>
+
             <div class="skills-grid">
-                
+
                 <div class="skill-card">
                     <i class="fab fa-html5 fa-3x text-danger mb-2"></i>
                     <h6 class="skill-name">HTML5</h6>
                 </div>
-                
+
                 <div class="skill-card">
                     <i class="fab fa-css3-alt fa-3x text-primary mb-2"></i>
                     <h6 class="skill-name">CSS3</h6>
@@ -143,22 +181,32 @@
     </section>
 
     <!-- Projects Section -->
+
     <section id="projects" class="py-5">
         <div class="container py-4">
+
             <h2 class="section-title">Featured Projects</h2>
+
             <div class="projects-grid">
-                
+
                 <!-- Project 1 -->
+
                 <div class="project-card">
                     <img src="https://via.placeholder.com/400x220" class="card-img-top" alt="Blog System">
+
                     <div class="project-body">
                         <h5 class="project-title">Dynamic Blog Management System</h5>
-                        <p class="project-desc">PHP और MySQL के साथ निर्मित पूर्ण CRUD एप्लिकेशन, जिसमें एडमिन डैशबोर्ड और इमेज अपलोड शामिल है।</p>
+
+                        <p class="project-desc">
+                            A complete CRUD application built with PHP and MySQL, featuring an admin dashboard and image upload functionality.
+                        </p>
+
                         <div class="project-badges">
                             <span class="project-badge">PHP</span>
                             <span class="project-badge">MySQL</span>
                             <span class="project-badge">Bootstrap</span>
                         </div>
+
                         <div class="project-footer">
                             <a href="#" class="btn btn-sm btn-outline-primary btn-pill">Live Demo</a>
                             <a href="#" class="code-link"><i class="fab fa-github fa-lg"></i> Code</a>
@@ -167,16 +215,23 @@
                 </div>
 
                 <!-- Project 2 -->
+
                 <div class="project-card">
-                    <img src="https://via.placeholder.com/400x220" class="card-img-top" alt="User Auth">
+                    <img src="https://via.placeholder.com/400x220" class="card-img-top" alt="User Authentication">
+
                     <div class="project-body">
                         <h5 class="project-title">Secure User Authentication</h5>
-                        <p class="project-desc">PHP Sessions और Password Hashing के साथ सुरक्षित लॉगिन, रजिस्ट्रेशन और पासवर्ड रीसेट सिस्टम।</p>
+
+                        <p class="project-desc">
+                            A secure login, registration, and password reset system using PHP Sessions and Password Hashing.
+                        </p>
+
                         <div class="project-badges">
                             <span class="project-badge">PHP</span>
                             <span class="project-badge">JavaScript</span>
                             <span class="project-badge">Bootstrap</span>
                         </div>
+
                         <div class="project-footer">
                             <a href="#" class="btn btn-sm btn-outline-primary btn-pill">Live Demo</a>
                             <a href="#" class="code-link"><i class="fab fa-github fa-lg"></i> Code</a>
@@ -185,16 +240,23 @@
                 </div>
 
                 <!-- Project 3 -->
+
                 <div class="project-card">
                     <img src="https://via.placeholder.com/400x220" class="card-img-top" alt="Weather App">
+
                     <div class="project-body">
                         <h5 class="project-title">Real-Time Weather App</h5>
-                        <p class="project-desc">JavaScript Fetch API और OpenWeather API का उपयोग करके किसी भी शहर का मौसम बताने वाली ऐप।</p>
+
+                        <p class="project-desc">
+                            A weather application that displays the weather of any city using JavaScript Fetch API and OpenWeather API.
+                        </p>
+
                         <div class="project-badges">
                             <span class="project-badge">JavaScript</span>
                             <span class="project-badge">API</span>
                             <span class="project-badge">CSS3</span>
                         </div>
+
                         <div class="project-footer">
                             <a href="#" class="btn btn-sm btn-outline-primary btn-pill">Live Demo</a>
                             <a href="#" class="code-link"><i class="fab fa-github fa-lg"></i> Code</a>
@@ -207,51 +269,68 @@
     </section>
 
     <!-- Contact Section -->
+
     <section id="contact" class="py-5 bg-light">
         <div class="container py-4">
+
             <h2 class="section-title">Get In Touch</h2>
+
             <div class="card-wrapper form-wrapper">
                 <div class="card p-5">
+
                     <form action="send_mail.php" method="POST">
+
                         <div class="form-grid">
+
                             <div class="form-group col-half">
-                                <label class="form-label">नाम</label>
-                                <input type="text" name="name" class="form-control" placeholder="आपका नाम" required>
+                                <label class="form-label">Name</label>
+                                <input type="text" name="name" class="form-control" placeholder="Your Name" required>
                             </div>
+
                             <div class="form-group col-half">
-                                <label class="form-label">ईमेल</label>
+                                <label class="form-label">Email</label>
                                 <input type="email" name="email" class="form-control" placeholder="name@example.com" required>
                             </div>
+
                             <div class="form-group col-full">
-                                <label class="form-label">विषय</label>
-                                <input type="text" name="subject" class="form-control" placeholder="प्रोजेक्ट के बारे में..." required>
+                                <label class="form-label">Subject</label>
+                                <input type="text" name="subject" class="form-control" placeholder="Regarding your project..." required>
                             </div>
+
                             <div class="form-group col-full">
-                                <label class="form-label">संदेश</label>
-                                <textarea name="message" class="form-control" rows="4" placeholder="अपना संदेश लिखें..." required></textarea>
+                                <label class="form-label">Message</label>
+                                <textarea name="message" class="form-control" rows="4" placeholder="Write your message..." required></textarea>
                             </div>
+
                             <div class="form-group col-full text-center mt-3">
-                                <button type="submit" class="btn btn-primary btn-pill btn-lg">संदेश भेजें</button>
+                                <button type="submit" class="btn btn-primary btn-pill btn-lg">Send Message</button>
                             </div>
+
                         </div>
                     </form>
+
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
+
     <footer class="footer py-4">
         <div class="container text-center">
+
             <div class="social-links mb-3">
                 <a href="#" class="social-icon"><i class="fab fa-github fa-lg"></i></a>
                 <a href="#" class="social-icon"><i class="fab fa-linkedin fa-lg"></i></a>
                 <a href="#" class="social-icon"><i class="fas fa-envelope fa-lg"></i></a>
             </div>
-            <p class="copyright mb-0">&copy; 2026 Developed with <i class="fas fa-heart text-danger"></i> using Pure HTML CSS & JavaScript.</p>
+
+            <p class="copyright mb-0">
+                &copy; 2026 Developed with <i class="fas fa-heart text-danger"></i> using Pure HTML, CSS & JavaScript.
+            </p>
+
         </div>
     </footer>
 
-   <script src="script.js"></script>
 </body>
 </html>
